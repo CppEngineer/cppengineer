@@ -66,9 +66,15 @@
 
 [![divider_moving_neon_gradient](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle_mirrored.svg)](https://github.com/hiradEmami)
 
-<p align="center">
-  <img src="./docs/assets/svg/pages/hirad_core.svg" width="100%" alt="System core panel" />
-</p>
+## `[𝕭𝖆𝖉𝖌𝖊𝖘]`
+
+<table>
+  <tr>
+    <td align="center" width="220">
+      <a href="https://credly.com">
+        <img width="150" src="https://github.com/user-attachments/assets/f608b465-b95b-43cc-96c3-cefa4a01912e" alt="LFD121: Developing Secure Software" />
+      </a>
+      <br/>
 
 
 [![divider_moving_neon_gradient](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_data_capsul.svg)](https://github.com/hiradEmami)

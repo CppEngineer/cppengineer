@@ -118,14 +118,14 @@
 <!-- PROJECTS -->
 <td width="260" valign="top" align="center">
 
-<h3>🧪 Projects</h3>
+<h3>Projects</h3>
 <br>
 
-<div style="width:220px;">
-  <a href="docs/pages/PROJECTS.md">
-    <img src="docs/assets/svg/pages/tech_projects_panel.svg" width="220" alt="Projects navigation panel">
-  </a>
-</div>
+<h3 align="center">
+    <samp>
+        <b><a target="_blank" href="https://github.com/game/"><b>Sirah</b></a></b>
+    </samp>
+</h3>
 
 </td>
 

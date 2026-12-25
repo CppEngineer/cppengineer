@@ -5,8 +5,8 @@
 <!-- Title -->
 <h3 align="center">
     <samp>
-        &gt; Hey There!, I am
-        <b><a target="_blank" href="https://www.linkedin.com/in/hirad-alagha/">Hirad Emamialagha</a></b>
+        &gt; Hello, Name is 
+        <b><a target="_blank" href="https://www.linkedin.com/in/aidev/">Sinan</a></b>
     </samp>
 </h3>
 
@@ -14,15 +14,15 @@
 
 <p align="center">
 <samp>
-「 Lead ML Engineer building scalable AI systems, MLOps platforms, and distributed ML infrastructure 」
+「 Just a Problem Creator and Solver 」
 </samp>
 </p>
 
 <p align="center">
-  <a href="https://hirademami.github.io/">
+  <a href="https://cppengineer.github.io/">
     <img src="https://img.shields.io/badge/GitHub%20Pages-live-22c55e?style=flat-square&logo=githubpages" alt="GitHub Pages live site" />
   </a>
-  <a href="https://github.com/HiradEmami/HiradEmami">
+  <a href="https://github.com/CppEngineer/cppengineer">
     <img src="https://img.shields.io/badge/profile%20repo-system%20README-a78bfa?style=flat-square&logo=github" alt="Profile repository badge" />
   </a>
   <a href="./docs/pages/COLLAB.md">
@@ -30,53 +30,39 @@
   </a>
 </p>
 
-
 <p align="center">
-  <img src="./docs/assets/svg/system/start_here_control_surface.svg" width="92%" alt="Start Here control surface linking the README to the website, labs, and collaboration path" />
-</p>
-
-<p align="center">
-  <a href="https://hirademami.github.io/"><b>Website</b></a>
+  <a href="https://CppEngineer.github.io/"><b>Website</b></a>
   &nbsp;|&nbsp;
-  <a href="./docs/pages/LABS.md"><b>Labs</b></a>
+  <a href="https://CppEngineer.github.io"><b>Projects</b></a>
   &nbsp;|&nbsp;
-  <a href="./docs/pages/COLLAB.md"><b>Collaboration</b></a>
+  <a href="https://CppEngineer.github.io"><b>Collaboration</b></a>
 </p>
 
 [![divider_arc_reactor](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg)](https://github.com/hiradEmami)
 
 <!-- Title -->
-<p align="center">
-  <img src="./docs/assets/svg/pages/system_access_title.svg" width="100%" alt="System access section title" />
-</p>
+## `[𝕽𝖆𝖓𝖐]`
 
-<p align="center">
+<table>
+  <tr>
+    <th align="center"> <b>HackTheBox </b></th>
+    <th align="center"> TryHackMe</th>
+  </tr>
+  <tr>
+    <td align="center" width="320">
+      <a href="https://hackthebox.com">
+        <img src="https://www.hackthebox.eu/badge/image/1208026" alt="HackTheBox Badge" />
+      </a>
+    </td>
+    <td align="center" width="320">
+      <a href="https://tryhackme.com">
+        <img width="230" src="https://github.com/user-attachments/assets/c2e211ab-bbb8-42a3-94a2-daf3b477d4b1" alt="TryHackMe Badge" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-<a href="https://hirademami.github.io/">
-  <img width="82%" src="./docs/assets/svg/system/portal_main.svg" alt="Hirad System portal" />
-</a>
-
-</p>
-
-<p align="center">
-
-<a href="https://hirademami.github.io/neural-lab/index.html">
-  <img width="32%" src="./docs/assets/svg/system/neural_lab.svg" alt="Neural Lab" />
-</a>
-<a href="https://hirademami.github.io/molecules/index.html">
-  <img width="32%" src="./docs/assets/svg/system/molecule_lab.svg" alt="Molecule Lab" />
-</a>
-<a href="https://hirademami.github.io/model-forge/index.html">
-  <img width="32%" src="./docs/assets/svg/system/model_forge.svg" alt="Model Forge" />
-</a>
-
-</p>
-
-<p align="center">
-  <a href="./docs/pages/LABS.md">
-    <img width="34%" src="./docs/assets/svg/system/explore_labs_button.svg" alt="Explore Labs" />
-  </a>
-</p>
+<br/>
 
 
 [![divider_moving_neon_gradient](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle_mirrored.svg)](https://github.com/hiradEmami)

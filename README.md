@@ -19,10 +19,10 @@
 </p>
 
 <p align="center">
-  <a href="https://cppengineer.github.io/">
+  <a href="https://Conditionally.github.io/">
     <img src="https://img.shields.io/badge/GitHub%20Pages-live-22c55e?style=flat-square&logo=githubpages" alt="GitHub Pages live site" />
   </a>
-  <a href="https://github.com/CppEngineer/cppengineer">
+  <a href="https://github.com/Conditionally/Conditionally">
     <img src="https://img.shields.io/badge/profile%20repo-system%20README-a78bfa?style=flat-square&logo=github" alt="Profile repository badge" />
   </a>
   <a href="./docs/pages/COLLAB.md">
@@ -31,11 +31,11 @@
 </p>
 
 <p align="center">
-  <a href="https://CppEngineer.github.io/"><b>Website</b></a>
+  <a href="https://Conditionally.github.io/"><b>Website</b></a>
   &nbsp;|&nbsp;
-  <a href="https://CppEngineer.github.io"><b>Projects</b></a>
+  <a href="https://Conditionally.github.io"><b>Projects</b></a>
   &nbsp;|&nbsp;
-  <a href="https://CppEngineer.github.io"><b>Collaboration</b></a>
+  <a href="https://Conditionally.github.io"><b>Collaboration</b></a>
 </p>
 
 [![divider_arc_reactor](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg)](https://github.com/hiradEmami)
@@ -121,7 +121,7 @@
 <h3>『𝐏𝐫𝐨𝐣𝐞𝐜𝐭𝐬』</h3>
 <h3 align="center">
     <samp>
-        <b><a target="_blank" href="https://github.com/cppengineer/game"><b>Sirah</b></a></b>
+        <b><a target="_blank" href="https://github.com/Conditionally/game"><b>Sirah</b></a></b>
     </samp>
 </h3>
 
@@ -159,7 +159,7 @@ I’m open to collaborating on:
 
 <br>
 
-<a href="https://cppengineer.github.io/">
+<a href="https://Conditionally.github.io/">
   <img src="https://img.shields.io/badge/Personal%20Website-cpp.github.io-36BCF7?style=for-the-badge&logo=google-chrome" alt="Personal website link">
 </a>
 <br><br>

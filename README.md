@@ -41,6 +41,7 @@
 [![divider_arc_reactor](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg)](https://github.com/hiradEmami)
 
 <!-- Title -->
+<p align="center">
 ## `[𝕽𝖆𝖓𝖐]`
 
 <table>
@@ -61,8 +62,7 @@
     </td>
   </tr>
 </table>
-
-<br/>
+</p>
 
 
 [![divider_moving_neon_gradient](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle_mirrored.svg)](https://github.com/hiradEmami)

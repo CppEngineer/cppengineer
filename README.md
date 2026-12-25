@@ -41,10 +41,8 @@
 [![divider_arc_reactor](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg)](https://github.com/hiradEmami)
 
 <!-- Title -->
-<p align="center">
-
   ## `[𝕽𝖆𝖓𝖐]`
-
+<p align="center">
 <table>
   <tr>
     <th align="center"> <b>HackTheBox </b></th>

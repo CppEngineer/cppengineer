@@ -119,27 +119,11 @@
 <td width="260" valign="top" align="center">
 
 <h3>Projects</h3>
-<br>
-
 <h3 align="center">
     <samp>
         <b><a target="_blank" href="https://github.com/game/"><b>Sirah</b></a></b>
     </samp>
 </h3>
-
-</td>
-
-<!-- AI DOMAINS -->
-<td width="260" valign="top" align="center">
-
-<h3>🧠 AI Domains</h3>
-<br>
-
-<div style="width:220px;">
-    <a href="docs/pages/AI_DOMAIN.md">
-        <img src="docs/assets/svg/pages/ai_domains.svg" width="220" alt="AI domains navigation panel">
-    </a>
-</div>
 
 </td>
 

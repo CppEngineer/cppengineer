@@ -148,7 +148,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Code%20Time-3817%20hrs%2020%20mins-blue?style=flat" alt="Code Time" />
+  <img src="https://shields.io" alt="Code Time" />
 </p>
 
 

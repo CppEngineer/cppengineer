@@ -42,7 +42,7 @@
 
 <!-- Title -->
   ## `[𝕽𝖆𝖓𝖐]`
-<p align="center">
+<h3 align="center">
 <table>
   <tr>
     <th align="center"> <b>HackTheBox </b></th>
@@ -61,7 +61,7 @@
     </td>
   </tr>
 </table>
-</p>
+</h3>
 
 
 [![divider_moving_neon_gradient](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle_mirrored.svg)](https://github.com/hiradEmami)

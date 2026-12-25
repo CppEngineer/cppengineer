@@ -132,7 +132,7 @@
 
 [![divider_moving_neon_gradient](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_circuit_pulse_bar.svg)](https://github.com/hiradEmami)
 
-### 📊 Vital Statistics
+### Vital Statistics
 
 
 <p align="center">
@@ -159,44 +159,38 @@
 <!-- LEFT: COLLAB -->
 <td width="33%" valign="top">
 
-<h2>🤝 Collaboration</h2>
+<h2>Collaboration</h2>
 
 I’m open to collaborating on:
 
 <ul>
-  <li>ML infrastructure projects</li>
-  <li>Reinforcement learning systems</li>
-  <li>Robotics & autonomous systems</li>
-  <li>Large-scale AI platforms</li>
+  <li>Gaming Projects</li>
+  <li>Project Contaning C++</li>
 </ul>
 
 </td>
 
 <!-- MIDDLE: PANEL -->
-<td width="34%" align="center" valign="middle">
-    <a href="docs/pages/COLLAB.md">
-        <img src="docs/assets/svg/pages/collaboration_panel.svg" width="200px" alt="Collaboration navigation panel" />
-    </a>
-</td>
+
 
 <!-- RIGHT: CONTACT -->
 <td width="33%" valign="top" align="center">
 
-<h2>📫 Contact</h2>
+<h2>Contact</h2>
 
 <br>
 
 <a href="https://hirademami.github.io/">
-  <img src="https://img.shields.io/badge/Personal%20Website-hirademami.github.io-36BCF7?style=for-the-badge&logo=google-chrome" alt="Personal website link">
+  <img src="https://img.shields.io/badge/Personal%20Website-cpp.github.io-36BCF7?style=for-the-badge&logo=google-chrome" alt="Personal website link">
 </a>
 <br><br>
 
-<a href="mailto:hirad.alagha@outlook.com">
+<a href="mailto:puzzledev@outlook.com">
   <img src="https://img.shields.io/badge/email-hirad.alagha@outlook.com-red?style=for-the-badge&logo=gmail" alt="Email contact link">
 </a>
 <br><br>
 
-<a href="https://www.linkedin.com/in/hirad-alagha/">
+<a href="https://www.linkedin.com/in/aidev/">
   <img src="https://img.shields.io/badge/linkedin-hirad--alagha-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn profile link">
 </a>
 
@@ -208,34 +202,13 @@ I’m open to collaborating on:
 [![divider_twin_serpant](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)](https://github.com/hiradEmami)
 
 <p align="center">
-⚡ Building scalable AI systems and machine learning infrastructure
+Love to Build Something Build and helpful for others.
 </p>
-<p align="center">
-Star ⭐ the repos if they helped you!
-</p>
-
-<p align="center">
-  <a href="./.github/CODE_OF_CONDUCT.md">Code of Conduct</a> ·
-  <a href="./.github/CONTRIBUTING.md">Contributing</a> ·
-  <a href="./.github/SECURITY.md">Security</a> ·
-  <a href="./docs/README.md">Docs</a> ·
-  <a href="./docs/pages/COLLAB.md">Collaboration</a> ·
-  <a href="./docs/meta/ROADMAP.md">Roadmap</a> ·
-  <a href="./docs/meta/STYLE_GUIDE.md">Style Guide</a> ·
-  <a href="./docs/meta/VISUAL_AUDIT.md">Visual Audit</a> ·
-  <a href="./docs/meta/SHOWCASE_STRATEGY.md">Showcase Strategy</a> ·
-  <a href="./docs/meta/ASSET_INDEX.md">Asset Index</a>
-</p>
-
-
-
 <p align="center">
     <a href="docs/easter-eggs/easter_egg.md">
         <img src="https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/icons/devops/icon_heartbeat_node.svg" width="20px" alt="Hidden easter egg link">
     </a>
 </p>
-
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&width=100" alt="Profile footer wave"/>
 </p>

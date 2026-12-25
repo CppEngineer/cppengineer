@@ -93,7 +93,7 @@
 [![divider_moving_neon_gradient](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_data_capsul.svg)](https://github.com/hiradEmami)
 
 
-#  Technologies, Projects
+#  𝙏𝙚𝙘𝙝𝙣𝙤𝙡𝙤𝙜𝙞𝙚𝙨, 𝙋𝙧𝙤𝙟𝙚𝙘𝙩𝙨
 
 <table border="0" cellspacing="10" cellpadding="0">
 <tr>
@@ -101,7 +101,7 @@
 <!-- LEFT: TOOLS -->
 <td width="420" valign="top" align="center">
 
-<h3>Technologies</h3>
+<h3>『𝐓𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐢𝐞𝐬』</h3>
 <br>
 
 <table align="center" cellspacing="0" cellpadding="6">
@@ -118,10 +118,10 @@
 <!-- PROJECTS -->
 <td width="260" valign="top" align="center">
 
-<h3>Projects</h3>
+<h3>『𝐏𝐫𝐨𝐣𝐞𝐜𝐭𝐬』</h3>
 <h3 align="center">
     <samp>
-        <b><a target="_blank" href="https://github.com/game/"><b>Sirah</b></a></b>
+        <b><a target="_blank" href="https://github.com/cppengineer/game"><b>Sirah</b></a></b>
     </samp>
 </h3>
 

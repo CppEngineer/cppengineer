@@ -170,7 +170,7 @@ I’m open to collaborating on:
 <br><br>
 
 <a href="https://www.linkedin.com/in/aidev/">
-  <img src="https://img.shields.io/badge/linkedin-hirad--alagha-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn profile link">
+  <img src="https://img.shields.io/badge/linkedin-Muhammad--Sinan-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn profile link">
 </a>
 
 </td>

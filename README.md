@@ -1,6 +1,7 @@
 <div align="center"> <h1>Some Achievements</h1>
   <br/> 
-## `[𝕽𝖆𝖓𝖐]`
+
+  ## `[𝕽𝖆𝖓𝖐]`
 
 <table>
   <tr>

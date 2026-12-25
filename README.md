@@ -130,28 +130,6 @@
 </tr>
 </table>
 
-[![divider_moving_neon_gradient](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_circuit_pulse_bar.svg)](https://github.com/hiradEmami)
-
-### Vital Statistics
-
-
-<p align="center">
-  <img src="https://herokuapp.com" alt="Streak" />
-</p>
-
-<p align="center">
-  <img src="https://vercel.app" alt="GitHub profile contribution summary" />
-</p>    
-
-<p align="center">
-  <img src="https://komarev.com" alt="Views" />
-</p>
-
-<p align="center">
-  <img src="https://shields.io" alt="Code Time" />
-</p>
-
-
 [![divider_twin_serpant](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)](https://github.com/hiradEmami)
 
 <table width="100%" border="0" cellspacing="10" cellpadding="0">

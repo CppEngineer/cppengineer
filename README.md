@@ -75,6 +75,17 @@
         <img width="150" src="https://github.com/user-attachments/assets/f608b465-b95b-43cc-96c3-cefa4a01912e" alt="LFD121: Developing Secure Software" />
       </a>
       <br/>
+      <sub><b>Developing Secure Software</b><br/>The Linux Foundation</sub>
+    </td>
+    <td align="center" width="220">
+      <a href="https://credly.com">
+        <img width="150" src="https://github.com/user-attachments/assets/73ef5362-acf0-4f2e-85fb-4f2f8995c927" alt="Foundations of Breach & Attack Simulation" />
+      </a>
+      <br/>
+      <sub><b>Breach & Attack Simulation</b><br/>AttackIQ</sub>
+    </td>
+  </tr>
+</table>
 
 
 [![divider_moving_neon_gradient](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_data_capsul.svg)](https://github.com/hiradEmami)
